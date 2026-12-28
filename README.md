@@ -78,10 +78,10 @@ The architecture cleanly decouples mathematical random generation, domain statis
 
 ## 🛠 Tech Stack
 
-- **Runtime & Framework:** [Svelte 5](https://svelte.dev/) (`^5.46.4`) utilizing Svelte 5 Runes (`$state`, `$derived`, `$effect`)
-- **3D Graphics & Rendering:** [Three.js](https://threejs.org/) (`^0.187.0`), `@types/three` (`^0.187.0`)
+- **Runtime & Framework:** [Svelte 5](https://svelte.dev/) (`~5.59.2`) utilizing Svelte 5 Runes (`$state`, `$derived`, `$effect`)
+- **3D Graphics & Rendering:** [Three.js](https://threejs.org/) (`^0.188.0`), `@types/three` (`^0.188.0`)
 - **Language & Typings:** [TypeScript](https://www.typescriptlang.org/) (`^6.0.3`), ECMAScript 2022 Target
-- **Build Tooling & Bundler:** [Vite 8](https://vite.dev/) (Rolldown) via [Vite+](https://viteplus.dev/) (`^1.6.0`), `@sveltejs/vite-plugin-svelte` (`^7.3.1`), with `codeSplitting` groups isolating `three`
+- **Build Tooling & Bundler:** [Vite 8](https://vite.dev/) (Rolldown) via [Vite+](https://viteplus.dev/) (`^1.6.0`), `@sveltejs/vite-plugin-svelte` (`^7.4.0`), with `codeSplitting` groups isolating `three`
 - **Testing & Quality:** `vite-plus/test` ([Vitest](https://vitest.dev/) `5.1.0`) with `@vitest/coverage-v8`, [Playwright](https://playwright.dev/) (`^1.65.0`, Chromium E2E), GitHub Actions CI, and a `pnpm run check` gate combining `tsc` (E2E project), `svelte-check`, and `vp check` (`oxfmt`, `oxlint`, type-check)
 - **Package Management & Engine:** [pnpm](https://pnpm.io/) (`pnpm@11.21.0`), Node.js `>=26.15.1` (pinned via `.node-version`)
 - **Cloud Infrastructure & Security:** [Cloudflare Pages](https://pages.cloudflare.com/) (`wrangler.jsonc`, `compatibility_date: 2026-11-01`), strict security headers via `public/_headers`

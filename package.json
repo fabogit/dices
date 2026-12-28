@@ -23,19 +23,19 @@
     "check": "pnpm run check:types && pnpm run check:style-colors && pnpm run check:svelte && vp check"
   },
   "dependencies": {
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.0",
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@testing-library/svelte": "^5.4.2",
     "@types/node": "^26.6.12",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "@vitest/coverage-v8": "5.1.0",
     "happy-dom": "^21.0.4",
-    "svelte": "^5.46.4",
-    "svelte-check": "^4.7.8",
+    "svelte": "~5.59.2",
+    "svelte-check": "^4.8.2",
     "typescript": "^6.0.3",
     "vite": "npm:@voidzero-dev/vite-plus-core@1.6.0",
     "vite-plus": "1.6.0"
